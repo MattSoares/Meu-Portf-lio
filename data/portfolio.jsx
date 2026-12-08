@@ -10,12 +10,18 @@ export const profile = {
 export const projects = {
   paygen: {
     images: [
-      { src: '/assets/paygen/desktop.jpg', alt: 'Painel mensal do PayGen com dados fictícios' },
       {
-        src: '/assets/paygen/operacao.jpg',
-        alt: 'Painel do PayGen em tema escuro com dados fictícios',
+        src: '/assets/paygen/atual-painel.jpg',
+        alt: 'Painel atual do PayGen em modo escuro com dados de demonstração',
       },
-      { src: '/assets/paygen/mobile.jpg', alt: 'Contas do PayGen no celular com dados fictícios' },
+      {
+        src: '/assets/paygen/atual-contas.jpg',
+        alt: 'Gestão atual de contas do PayGen em modo escuro',
+      },
+      {
+        src: '/assets/paygen/atual-nova-conta.jpg',
+        alt: 'Cadastro de nova conta do PayGen em modo escuro',
+      },
     ],
   },
   odontovida: {
