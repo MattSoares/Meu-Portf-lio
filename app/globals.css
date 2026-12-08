@@ -436,6 +436,10 @@ svg {
   background: transparent;
 }
 
+.project-feature + .project-feature {
+  padding-top: 72px;
+}
+
 .project-feature {
   display: grid;
   grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr);
@@ -1192,6 +1196,7 @@ svg {
     padding-bottom: 56px;
   }
 
+  .project-feature + .project-feature,
   .project-secondary {
     padding-top: 56px;
   }
