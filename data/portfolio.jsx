@@ -8,6 +8,16 @@ export const profile = {
 };
 
 export const projects = {
+  paygen: {
+    images: [
+      { src: '/assets/paygen/desktop.jpg', alt: 'Painel mensal do PayGen com dados fictícios' },
+      {
+        src: '/assets/paygen/operacao.jpg',
+        alt: 'Painel do PayGen em tema escuro com dados fictícios',
+      },
+      { src: '/assets/paygen/mobile.jpg', alt: 'Contas do PayGen no celular com dados fictícios' },
+    ],
+  },
   odontovida: {
     repository: 'https://github.com/MattSoares/Clinica-OdontoVida-Fullstack',
     images: [

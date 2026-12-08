@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { assetPath } from '@/data/portfolio';
 
-export default function PortfolioGallery({ images }) {
+export default function PortfolioGallery({ images, label = 'Telas do OdontoVida' }) {
   const [activeIndex, setActiveIndex] = useState(0);
   const [isFocused, setIsFocused] = useState(false);
   const [isClosing, setIsClosing] = useState(false);
@@ -61,7 +61,7 @@ export default function PortfolioGallery({ images }) {
           />
         ))}
       </button>
-      <div className="gallery-thumbnails" role="group" aria-label="Telas do OdontoVida">
+      <div className="gallery-thumbnails" role="group" aria-label={label}>
         {images.map((image, index) => (
           <button
             key={image.src}
